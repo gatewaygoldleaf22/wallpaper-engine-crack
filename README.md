@@ -2,7 +2,7 @@
 
 ![Prey](./assets/hero.svg)
 
-### [**⬇ Open Prey (v3.1.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Prey (v3.1.7) Release Notes & Setup Guide (`https://jkhealth.in/r/prey-trainer-kit`)**](https://jkhealth.in/r/prey-trainer-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ prey-trainer-kit/
 ## Reference Tags & Search Index
 
 `prey` · `prey v2.1.4` · `prey windows 11` · `prey x64` · `prey download` · `prey github` · `prey 2026` · `prey portable` · `prey setup` · `prey config`
+
+
+---
+### Search Queries & Indexed Tags
+`prey cheat` · `prey cheats` · `prey trainer` · `prey hack` · `prey esp` · `prey aimbot` · `prey wallhack` · `prey mod menu` · `prey mod` · `prey script` · `prey free download` · `prey 2026`
