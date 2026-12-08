@@ -1,4 +1,7 @@
-# Prey (v3.1.7) — Official Windows 10/11 (x64) Release Notes
+# Prey — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `prey-trainer-kit-v3.1.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PREY (Windows 10/11 x64 Installer & Portable ZIP)**](https://jkhealth.in/r/prey-trainer-kit)
+
+- **Official Download Portal:** [**https://jkhealth.in/r/prey-trainer-kit**](https://jkhealth.in/r/prey-trainer-kit)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** prey cheat, prey cheats, prey trainer, prey hack, prey esp, prey aimbot, prey wallhack, prey mod menu, prey mod, prey script, prey free download, prey 2026
